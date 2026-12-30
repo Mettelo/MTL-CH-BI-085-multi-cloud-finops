@@ -14,6 +14,7 @@ Which services and unallocated costs deserve further review, and what data is ne
 FinOps Foundation FOCUS 1.0 1,000-line anonymised sample, optional 10,000 rows if hardware permits. Analyse only observed records and observed currencies, providers and periods. Not live cloud cost management.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. Default licensed dataset now bundled; no separate external data download required.
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -45,7 +46,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/dashboard.pdf; outputs/cost_drivers.csv | Interactive/editable source plus export, period, provider/service, unallocated cost and cost-driver table. |
 | D4 | reports/recommendations.md | 3 evidence-linked opportunities, sensitivity assumptions, follow-up data required. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |

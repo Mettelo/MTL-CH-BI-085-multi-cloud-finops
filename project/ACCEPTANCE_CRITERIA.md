@@ -19,3 +19,9 @@ billed/effective total = sum of chosen cost by currency; allocation coverage = k
 5. Clean rerun representative cases; report actual command, date and outcome. No fabricated pass.
 
 A below-threshold model can be an honest completed evaluation; do not recommend release if target fails. Mandatory safety/source/reproducibility failures are incomplete until resolved.
+
+## Participant completion gate
+
+Reconcile billed and effective totals separately to ≤0.01 per currency, explain exclusions, preserve negative charges; 5 source rows traced; no cross-currency sum or full-enterprise claim; savings scenarios explicitly hypothetical.
+
+Validate the [output contract](../templates/OUTPUT_CONTRACT.md). Pilot targets are decision rules, not achieved results. Retain full failure denominators.

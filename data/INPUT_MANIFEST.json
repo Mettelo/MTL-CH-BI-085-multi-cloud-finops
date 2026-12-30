@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    [
+      "data/raw/focus_sample.csv",
+      "csv",
+      1000,
+      [
+        "ProviderName",
+        "BillingCurrency",
+        "BilledCost",
+        "EffectiveCost",
+        "ServiceName",
+        "Tags"
+      ],
+      "https://raw.githubusercontent.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS-Sample-Data/main/FOCUS-1.0/focus_sample.csv",
+      "data/samples/publisher/focus_sample.csv"
+    ]
+  ]
+}

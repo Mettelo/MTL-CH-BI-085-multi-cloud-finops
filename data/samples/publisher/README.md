@@ -1,0 +1,2 @@
+# Publisher input
+FinOps Foundation FOCUS 1.0 Sample Data, unmodified [source](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS-Sample-Data/blob/main/FOCUS-1.0/focus_sample.csv), blob SHA 8d7568d2c024926d086b4d232010f9a0580657d2; [CC BY 4.0 licence](LICENSE-FOCUS.md). 1,000 rows plus header. Source describes anonymised real billing data. Default source snapshot, do not combine with larger sample.
