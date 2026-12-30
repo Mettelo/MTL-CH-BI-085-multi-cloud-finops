@@ -5,6 +5,15 @@ This is step-by-step guidance, not completed solution code. FinOps Foundation FO
 ## Phase 0 — make inputs ready
 Open focus_sample.csv; locate ProviderName, BillingCurrency, BilledCost and EffectiveCost. Sum one currency independently before any grouping. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: open billing data
+In Excel/LibreOffice import data/raw/focus_sample.csv as CSV (comma separator, double-quote text). Preserve IDs as text. Locate ProviderName, BillingCurrency, BilledCost and EffectiveCost. Confirm how NULL is written. In a pivot, place BillingCurrency in Rows and BilledCost in Values (Sum); use that as independent reconciliation. Add ProviderName only after checking totals. In Python a simple header check is:
+
+```sh
+python -c "import csv; r=csv.DictReader(open('data/raw/focus_sample.csv',encoding='utf-8-sig')); print(r.fieldnames); print(next(r)['BillingCurrency'])"
+```
+
+If using Power BI Desktop: Get Data → Text/CSV → Transform Data; set currency fields to text, cost columns numeric and date fields as dates. Apply source-defined nulls, preserve credits. Create separate cost measures grouped by currency; no currency conversion without sourced rates.
+
 ## Phase 1 — Prepare
 
 Download sample and check column headers; profile currency, charge categories, billing periods, nulls and duplicates. Retain credit/negative costs rather than dropping them.
